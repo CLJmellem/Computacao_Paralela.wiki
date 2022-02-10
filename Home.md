@@ -1,1 +1,4 @@
-Welcome to the Computacao_Paralela wiki!
+Grupo de Computação Paralela do Grupo FC++
+
+
+
